@@ -1,6 +1,6 @@
 {
   "name": "@topo-js/medusa-plugin-abandoned-cart",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Abandoned cart reminders for Medusa 2: a scheduled job emails carts left with items (1h, 24h, 72h or your own steps) through the Notification Module with a recovery link, respects marketing consent, tracks recoveries, and lists everything in the admin.",
   "license": "MIT",
   "author": "TOPO",
