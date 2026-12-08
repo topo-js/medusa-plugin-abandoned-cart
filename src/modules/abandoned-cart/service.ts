@@ -21,11 +21,12 @@ class AbandonedCartModuleService extends MedusaService({
 }) {
   protected readonly options_: ResolvedAbandonedCartOptions;
 
+  // Medusa passes (container, options); both go on to MedusaService.
   constructor(
-    container: InjectedDependencies,
-    options: AbandonedCartModuleOptions = {},
+    ...args: [InjectedDependencies, AbandonedCartModuleOptions?, ...unknown[]]
   ) {
-    super(...arguments);
+    super(...args);
+    const [container, options = {}] = args;
     this.options_ = resolveAbandonedCartOptions(options);
 
     if (!this.options_.storefrontUrl) {
