@@ -1,0 +1,72 @@
+{
+  "topojsAbandonedCart": {
+    "menu": "Abandoned carts",
+    "title": "Abandoned carts",
+    "subtitle": "Carts left with an email and items, and the reminders sent to win them back.",
+    "search": "Search by email",
+    "empty": "No abandoned carts yet",
+    "noResults": "No abandoned carts match the filters",
+    "columns": {
+      "email": "Email",
+      "items": "Items",
+      "total": "Total",
+      "lastActivity": "Last activity",
+      "reminders": "Reminders",
+      "status": "Status"
+    },
+    "filters": {
+      "recovered": "Recovered",
+      "yes": "Recovered",
+      "no": "Not recovered"
+    },
+    "status": {
+      "recovered": "Recovered",
+      "opted_out": "No consent",
+      "reminded": "Reminded",
+      "pending": "Pending"
+    },
+    "fields": {
+      "status": "Status",
+      "customer": "Customer",
+      "guest": "Guest",
+      "name": "Name",
+      "phone": "Phone",
+      "lastActivity": "Last activity",
+      "detectedAt": "Detected",
+      "consent": "Marketing consent",
+      "consentYes": "Yes",
+      "consentNo": "No (opted out)",
+      "consentUnknown": "Not stated",
+      "order": "Order",
+      "recoveredAt": "Recovered",
+      "total": "Total",
+      "recoveryUrl": "Recovery link",
+      "cart": "Cart"
+    },
+    "items": {
+      "title": "Items",
+      "product": "Product",
+      "quantity": "Quantity",
+      "unitPrice": "Unit price",
+      "total": "Total",
+      "empty": "The cart has no items any more"
+    },
+    "reminders": {
+      "title": "Reminders",
+      "reminder": "Reminder {{number}}",
+      "date": "Date",
+      "template": "Template",
+      "status": "Status",
+      "empty": "No reminders sent yet",
+      "statuses": {
+        "sent": "Sent",
+        "failed": "Failed",
+        "skipped": "Skipped"
+      }
+    },
+    "toast": {
+      "loadFailed": "Couldn't load the abandoned carts: {{message}}",
+      "copied": "Link copied"
+    }
+  }
+}

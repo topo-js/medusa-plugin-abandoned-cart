@@ -1,0 +1,72 @@
+{
+  "topojsAbandonedCart": {
+    "menu": "Carritos abandonados",
+    "title": "Carritos abandonados",
+    "subtitle": "Carritos que se quedaron con email y productos, y los recordatorios enviados para recuperarlos.",
+    "search": "Buscar por email",
+    "empty": "Aún no hay carritos abandonados",
+    "noResults": "Ningún carrito abandonado coincide con los filtros",
+    "columns": {
+      "email": "Email",
+      "items": "Artículos",
+      "total": "Total",
+      "lastActivity": "Última actividad",
+      "reminders": "Recordatorios",
+      "status": "Estado"
+    },
+    "filters": {
+      "recovered": "Recuperado",
+      "yes": "Recuperados",
+      "no": "Sin recuperar"
+    },
+    "status": {
+      "recovered": "Recuperado",
+      "opted_out": "Sin consentimiento",
+      "reminded": "Recordado",
+      "pending": "Pendiente"
+    },
+    "fields": {
+      "status": "Estado",
+      "customer": "Cliente",
+      "guest": "Invitado",
+      "name": "Nombre",
+      "phone": "Teléfono",
+      "lastActivity": "Última actividad",
+      "detectedAt": "Detectado",
+      "consent": "Consentimiento de marketing",
+      "consentYes": "Sí",
+      "consentNo": "No (se dio de baja)",
+      "consentUnknown": "Sin indicar",
+      "order": "Pedido",
+      "recoveredAt": "Recuperado",
+      "total": "Total",
+      "recoveryUrl": "Enlace de recuperación",
+      "cart": "Carrito"
+    },
+    "items": {
+      "title": "Artículos",
+      "product": "Producto",
+      "quantity": "Cantidad",
+      "unitPrice": "Precio unitario",
+      "total": "Total",
+      "empty": "El carrito ya no tiene artículos"
+    },
+    "reminders": {
+      "title": "Recordatorios",
+      "reminder": "Recordatorio {{number}}",
+      "date": "Fecha",
+      "template": "Plantilla",
+      "status": "Estado",
+      "empty": "Aún no se ha enviado ningún recordatorio",
+      "statuses": {
+        "sent": "Enviado",
+        "failed": "Fallido",
+        "skipped": "Omitido"
+      }
+    },
+    "toast": {
+      "loadFailed": "No se pudieron cargar los carritos abandonados: {{message}}",
+      "copied": "Enlace copiado"
+    }
+  }
+}
